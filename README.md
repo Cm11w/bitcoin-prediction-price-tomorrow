@@ -1,8 +1,8 @@
 # Bitcoin Prediction Price Tomorrow — entry
 
-![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)
-![Node 22](https://img.shields.io/badge/node-22-green)
-![License MIT](https://img.shields.io/badge/license-MIT-lightgrey)
+[![make.fun](https://make.fun/badge/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe.svg)](https://make.fun/bounty/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe)
+[![rank](https://make.fun/badge/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe/Cm11w/bitcoin-prediction-price-tomorrow/rank.svg)](https://make.fun/bounty/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe)
+[![reward](https://make.fun/badge/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe/Cm11w/bitcoin-prediction-price-tomorrow/reward.svg)](https://make.fun/bounty/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe)
 
 Repo: `Cm11w/bitcoin-prediction-price-tomorrow` — entry for the make.fun
 bounty `u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe`
